@@ -1,0 +1,13 @@
+{
+  "name": "vscode-plugin-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "echo Prettier is handled by the VS Code extension on save"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}

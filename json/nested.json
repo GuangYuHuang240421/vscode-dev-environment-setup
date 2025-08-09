@@ -1,0 +1,76 @@
+{
+  "插件示範": "Indent Rainbow + Material Icon Theme + JSON Tools",
+  "說明": {
+    "Indent_Rainbow": "觀察左側縮排有不同顏色條紋",
+    "Material_Icons": "檔案圖示會顯示 JSON 專用圖示",
+    "JSON_Tools": "Command Palette 可執行 JSON 格式化/壓縮/排序"
+  },
+  "試試看": {
+    "操作1": "故意打亂格式再存檔，看 Prettier 自動修正",
+    "操作2": "Command Palette → 'JSON: Sort keys' 按鍵排序",
+    "操作3": "Command Palette → 'JSON: Minify' 壓縮成一行"
+  },
+  "多層嵌套示範": {
+    "level1": {
+      "level2": {
+        "level3": {
+          "level4": {
+            "array": [
+              1,
+              2,
+              {
+                "nested_object": {
+                  "deep_array": [
+                    "item1",
+                    "item2",
+                    {
+                      "very_deep": {
+                        "value": "觀察這裡的縮排顏色"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "複雜資料結構": {
+    "users": [
+      {
+        "id": 1,
+        "name": "Alice",
+        "profile": {
+          "email": "alice@example.com",
+          "settings": {
+            "theme": "dark",
+            "notifications": {
+              "email": true,
+              "push": false,
+              "sms": {
+                "enabled": true,
+                "number": "+1234567890"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": 2,
+        "name": "Bob",
+        "profile": {
+          "email": "bob@example.com",
+          "settings": {
+            "theme": "light",
+            "notifications": {
+              "email": false,
+              "push": true
+            }
+          }
+        }
+      }
+    ]
+  }
+}

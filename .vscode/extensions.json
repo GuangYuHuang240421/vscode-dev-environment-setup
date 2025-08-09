@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    "golang.Go",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.black-formatter",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "streetsidesoftware.code-spell-checker",
+    "ms-azuretools.vscode-docker",
+    "ms-vscode-remote.remote-ssh",
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    "vivaxy.vscode-conventional-commits",
+    "adam-bender.commit-message-editor",
+    "usernamehw.errorlens",
+    "oderwat.indent-rainbow",
+    "CoenraadS.bracket-pair-color-dlw",
+    "PKief.material-icon-theme",
+    "zainchen.json",
+    "zhuangtongfa.Material-theme",
+    "enkia.tokyo-night",
+    "GitHub.github-vscode-theme",
+    "sdras.night-owl",
+    "MS-CEINTL.vscode-language-pack-zh-hant",
+    "DavidAnson.vscode-markdownlint"
+  ]
+}
